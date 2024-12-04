@@ -1,3 +1,4 @@
+> [Day 1 Challenge](https://adventofcode.com/2024/day/1)
 # Task 1
 ## Understanding the Puzzle
 The puzzle implies that there are two columns filled with a limited amount of rows. These columns represent as a array. Sort the two arrays in an ascending order and find the distance between the two. Then, sum the distance altogether.
