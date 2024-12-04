@@ -9,7 +9,7 @@ xmul(2,4)&mul[3,7]!^don't()_mul(5,5)+mul(32,64](mul(11,8)undo()?mul(8,5))
 ```
 The program checks where does `mul(` starts, which is at `mul(2,4)`, `mul(5,5)`, `mul(32,64]`, `mul(11,8)`, and `mul(8,5)`. From here, the program checks the `)`, and it sums up to only `mul(2,4)`, `mul(5,5)`, `mul(11,8)`, and `mul(8,5)`. After checking the digits between to see if they're valid, the multiplication is then performed.
 ## My Python Program
-```
+```python
 i = 0
 index_with_muls = []
 while True:
@@ -40,7 +40,7 @@ xmul(2,4)&mul[3,7]!^don't()_mul(5,5)+mul(32,64](mul(11,8)undo()?mul(8,5))
 ```
 From the string above, the program finds where `mul(` is located. Then, the program also finds the index of where `do()` and `don't()`. Since the `mul(5,5)`, `mul(32,64]`, and `mul(11,8)` has an index of greater than `don't()` and no `do()` exists within them, the program doesn't read them. But because `do()` exists before `mul(8,5)`, then the program reads that function. Hence, the program only reads `mul(2,4)` and `mul(8,5)`, resulting in a total value of 48.
 ## My Python Program
-```
+```python
 total = 0
 
 do_index = []
