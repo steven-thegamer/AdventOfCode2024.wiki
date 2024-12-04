@@ -14,7 +14,7 @@ The provided example is as such below.
 ```
 After sorted, the left array is `[1,2,3,3,3,4]` and the right array is `[3,3,3,4,5,9]`. Perform a loop on one of the array since they both have the same length and calculate the distance, and sum them together.
 ## My Python Program
-```
+```python
 distance = 0
 for j in range(len(left)):
     distance += abs(sorted_left[j] - sorted_right[j])
@@ -36,7 +36,7 @@ The provided example is as such below.
 ```
 After sorted, the hashed map is written as such below `{3: 3; 4: 1; 5: 1; 9: 1}`. From the left array, we can see that the element 1 and 2 values 0, so those are skipped. The element 3 exists in the hashed map, which causes the similarity score to add by 9 (since 3 * 3 = 9). And this applies to the other elements value 3. And lastly, the element value 4 increments the similarity score by 4 (since 4 * 1 = 4), which makes the total value of similarity score by 31.
 ## My Python Program
-```
+```python
 similarity_score = 0
 dict_value = {}
 for j in range(len(right)):
